@@ -1,0 +1,6 @@
+1. Build a website to upload image
+2. Build backend in nodejs
+3. Launch EC2instance
+4. git clone
+5. install nginx nodejsgit
+6. make folder "upload"
